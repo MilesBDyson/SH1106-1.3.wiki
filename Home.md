@@ -8,7 +8,7 @@ Below you will find the wiring diagram for connecting the SH1106 display board t
 > 1. Connect The Positive and Negative lines, With this board there is an option of using 3.3v or 5v depending on your requirements if running off of a battery or solar powered you should use the lower voltage to increase the battery life.
 > 1. Double check all your connections before applying any power.
 > 1. Plug in the power supply to your BeagleBone Black to begin the boot sequence.
-> 1. Log In, Upload and execute the test.py file.
+> 1. Log In, Upload and execute the hello.py file.
 
 
 <img width="470" height="470" alt="Untitled Sketch_bb" src="https://github.com/user-attachments/assets/94cf21d5-5254-4b02-88f0-ae32a7781dff" />
