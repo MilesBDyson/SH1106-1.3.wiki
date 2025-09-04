@@ -13,6 +13,6 @@ Below you will find the wiring diagram for connecting the SH1106 display board t
 
 <img width="470" height="470" alt="Untitled Sketch_bb" src="https://github.com/user-attachments/assets/94cf21d5-5254-4b02-88f0-ae32a7781dff" />
 
-If all went well you should see the current Time.
+If all went well you should see the Hello World printed on your new display.
 
 [![Hits](https://hits.sh/github.com/MilesBDyson/SH1106-1.3/wiki.svg)](https://hits.sh/github.com/MilesBDyson/SH1106-1.3/wiki/)
